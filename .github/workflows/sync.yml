@@ -1,14 +1,8 @@
 name: Sincronizar evaluaciones
 
+# Aplicación discontinuada: conservar ejecución manual para recuperación.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '15 10 * * *'
-  push:
-    paths:
-      - 'scripts/**'
-      - 'config/**'
-      - '.github/workflows/sync.yml'
 
 permissions:
   contents: write
